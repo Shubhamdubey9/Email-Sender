@@ -1,0 +1,18 @@
+{
+  "name": "bulk-email-sender",
+  "version": "1.0.0",
+  "description": "Send emails in bulk separately to a list of users",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "send": "node src/index.js",
+    "dry-run": "node src/index.js --dry-run"
+  },
+  "keywords": ["email", "bulk", "nodemailer"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "nodemailer": "^6.10.0"
+  }
+}
